@@ -11,8 +11,6 @@ rules:
   - secrets
   verbs:
   - get
-  - list
-  - watch
 - apiGroups:
   - alerts.k8s.newrelic.com
   resources:
